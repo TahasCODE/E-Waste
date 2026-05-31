@@ -1,0 +1,7 @@
+.evn
+node_modules
+package-lock.json
+dist
+*.log
+*.env
+.vercel
